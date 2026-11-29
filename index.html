@@ -1,0 +1,1023 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Emma Kennington — Interactive Designer</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="Emma Kennington, Interactive Designer at Sandhills Global. 200+ websites designed & built, mentor to 7 new hires, mockup work for Dynapac, Daimler & Volvo."
+    />
+    <script>
+      document.documentElement.classList.add("js");
+    </script>
+    <link rel="icon" href="logo.png" />
+    <link rel="stylesheet" href="style.css" type="text/css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css"
+      integrity="sha512-Kc323vGBEqzTmouAECnVceyQqyqdsSiqLQISBL29aUW4U/M7pSPA/gEUZQqv1cwx4OnYxTxve5UMg5GT6L4JJg=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+  </head>
+
+  <body>
+    <div
+      class="page-loader"
+      id="pageLoader"
+      role="status"
+      aria-label="Loading portfolio"
+    ></div>
+    <div class="bg-img"></div>
+    <div class="bg-styles"></div>
+    <button class="btn btn-ghost fixed-btn" id="audioBtn">Toggle Audio</button>
+    <audio id="myAudio" src="siteart/creepy.wav" loop></audio>
+    <header>
+      <div class="header">
+        <div class="logo">
+          <img src="logo.png" alt="Emma Kennington's Logo" />
+        </div>
+        <button
+          class="nav-toggle"
+          id="navToggle"
+          aria-label="Toggle navigation"
+          aria-expanded="false"
+        >
+          <span></span><span></span><span></span>
+        </button>
+        <nav id="siteNav">
+          <ul>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#work">Work</a></li>
+            <li><a href="#experience">Experience</a></li>
+            <li><a href="#about">About</a></li>
+            <li>
+              <a
+                href="siteart/resume2026.pdf"
+                target="_blank"
+                class="nav-resume"
+                >Resume</a
+              >
+            </li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <div class="hero-background" id="top">
+      <div class="hero">
+        <h1>Hey, I'm Emma.<br />Web Designer &amp; Developer</h1>
+        <p class="hero-sub">
+          I'm a front-end developer and interactive designer with a passion for
+          building intuitive digital experiences and solving problems through
+          code.
+        </p>
+        <div class="hero-ctas">
+          <a href="#work" class="btn btn-primary">See My Work</a>
+          <a href="siteart/resume2026.pdf" target="_blank" class="btn btn-ghost"
+            >Grab My Resume</a
+          >
+        </div>
+      </div>
+    </div>
+
+    <section
+      class="horror-warning"
+      id="horrorWarning"
+      aria-labelledby="horrorWarningTitle"
+    >
+      <div class="horror-warning-copy">
+        <h2 id="horrorWarningTitle">Do you like to be scared?</h2>
+        <p>
+          <strong>A quick jumpscare warning.</strong>
+        </p>
+      </div>
+      <div class="horror-warning-choices">
+        <div class="horror-choice">
+          <button
+            class="btn btn-primary"
+            type="button"
+            data-horror-choice="yes"
+          >
+            Bring it on
+          </button>
+          <p>I love horror.</p>
+        </div>
+        <div class="horror-choice">
+          <button class="btn btn-ghost" type="button" data-horror-choice="no">
+            Not today
+          </button>
+          <p>Keep it creepy, not scary.</p>
+        </div>
+      </div>
+    </section>
+
+    <div class="cards-bg">
+      <h2 class="section-title" id="skills">Where Design Meets Development</h2>
+      <div class="cards-wrap">
+        <div class="flip-card">
+          <div class="flip-card-inner">
+            <div class="flip-card-front"><img src="siteart/tarot-1.png" /></div>
+            <div class="flip-card-back">
+              <div class="skill">
+                <i class="fa fa-palette"></i>
+                <h3>Website Design</h3>
+                <p>
+                  I design unique, engaging layouts that don't look like
+                  everyone else's dealer template. Built in Figma &amp;
+                  Photoshop.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="flip-card">
+          <div class="flip-card-inner">
+            <div class="flip-card-front"><img src="siteart/tarot-2.png" /></div>
+            <div class="flip-card-back">
+              <div class="skill">
+                <i class="fa fa-code"></i>
+                <h3>Front-End Development</h3>
+                <p>
+                  I turn designs into responsive, functional websites using
+                  clean HTML, CSS, and JavaScript, with personal React projects
+                  expanding my development experience.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="flip-card">
+          <div class="flip-card-inner">
+            <div class="flip-card-front"><img src="siteart/tarot-3.png" /></div>
+            <div class="flip-card-back">
+              <div class="skill">
+                <i class="fa fa-search"></i>
+                <h3>Accessibility & SEO</h3>
+                <p>
+                  I build with discoverability and accessibility in mind,
+                  applying SEO best practices and conducting website audits to
+                  identify opportunities for improvement.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="flip-card">
+          <div class="flip-card-inner">
+            <div class="flip-card-front"><img src="siteart/tarot-4.png" /></div>
+            <div class="flip-card-back">
+              <div class="skill">
+                <i class="fa fa-chalkboard-user"></i>
+                <h3>Mentorship &amp; Training</h3>
+                <p>
+                  I rebuilt our new-hire training documentation and have
+                  personally trained 7 new designers.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="projects">
+      <h2 class="section-title">Selected Work</h2>
+      <p class="projects-sub">
+        A collection of websites and applications I've designed and developed.
+        Hover to preview, click to explore each project.
+      </p>
+      <div class="work-wrapper" id="work">
+        <figure class="work" data-name="405 Tractor">
+          <div class="work-thumb">
+            <img
+              src="siteart/405tractor.jpg"
+              alt="405 Tractor mockup"
+              loading="lazy"
+            />
+          </div>
+          <span class="scroll-hint">Click for full page ↗</span>
+          <template class="project-details">
+            <h2 class="project-title">405 Tractor</h2>
+            <h3>Bringing the design to life</h3>
+            <p>
+              I translated the approved designs into a functional, responsive
+              website, handling the front-end implementation and visual
+              presentation. My work focused on custom layouts, page styling,
+              navigation, and responsive behavior.
+            </p>
+            <p>
+              The standardized backend, inventory functionality, and platform
+              infrastructure were handled by a separate team. My
+              responsibilities centered on the design and front-end website
+              experience.
+            </p>
+            <h3 class="project-specs-title">Project specifications</h3>
+            <dl class="project-specs">
+              <div>
+                <dt>Client</dt>
+                <dd>405 Tractor</dd>
+              </div>
+              <div>
+                <dt>Industry</dt>
+                <dd>Agricultural Equipment &amp; RV</dd>
+              </div>
+              <div>
+                <dt>My role</dt>
+                <dd>Website Designer &amp; Front-End Developer</dd>
+              </div>
+              <div>
+                <dt>Responsibilities</dt>
+                <dd>Consultation, UI design, front-end development</dd>
+              </div>
+              <div>
+                <dt>Platform</dt>
+                <dd>Custom HTML</dd>
+              </div>
+              <div>
+                <dt>Technologies</dt>
+                <dd>HTML, CSS, JavaScript</dd>
+              </div>
+            </dl>
+            <h3>My role &amp; contributions</h3>
+            <p>
+              I worked with the client to understand its brand, goals, and
+              requirements, then shaped those needs into the visual design and
+              responsive front-end implementation.
+            </p>
+            <ul class="contributions-list">
+              <li>Client consultation and requirements gathering</li>
+              <li>
+                Website layout, visual design, and Figma/Photoshop mockups
+              </li>
+              <li>Front-end development using HTML, CSS, and JavaScript</li>
+              <li>Responsive design, SEO, and accessibility considerations</li>
+            </ul>
+            <h3>Technical scope</h3>
+            <p>
+              Backend infrastructure and inventory management were maintained by
+              a separate development team on Sandhills Global's standardized
+              platform. My work focused on the website's design, presentation,
+              and front-end experience.
+            </p>
+          </template>
+        </figure>
+        <figure class="work" data-name="Carter Turf &amp; Tractor">
+          <div class="work-thumb">
+            <img
+              src="siteart/carterturfandtractor.jpg"
+              alt="Carter Turf & Tractor mockup"
+              loading="lazy"
+            />
+          </div>
+          <span class="scroll-hint">Click for full page ↗</span>
+          <template class="project-details">
+            <h2 class="project-title">Carter Turf &amp; Tractor</h2>
+            <h3>Bringing the design to life</h3>
+            <p>
+              Carter Turf & Tractor is a Kubota dealership, which meant the
+              website needed to balance the dealership's individual brand
+              identity with Kubota's manufacturer branding and co-op marketing
+              requirements.
+            </p>
+            <p>
+              My work focused on creating custom page layouts, implementing
+              front-end styling, and ensuring the website maintained a
+              consistent, responsive experience while adhering to applicable
+              manufacturer and co-op guidelines.
+            </p>
+            <h3 class="project-specs-title">Project specifications</h3>
+            <dl class="project-specs">
+              <div>
+                <dt>Client</dt>
+                <dd>Carter Turf &amp; Tractor</dd>
+              </div>
+              <div>
+                <dt>Industry</dt>
+                <dd>Turf &amp; agricultural equipment</dd>
+              </div>
+              <div>
+                <dt>My role</dt>
+                <dd>Website Designer &amp; Front-End Developer</dd>
+              </div>
+              <div>
+                <dt>Responsibilities</dt>
+                <dd>
+                  Client consultation, UI design, WordPress customization,
+                  front-end development, and co-op compliance
+                </dd>
+              </div>
+              <div>
+                <dt>Platform</dt>
+                <dd>WordPress / Sandhills Global CMS</dd>
+              </div>
+              <div>
+                <dt>Technologies</dt>
+                <dd>HTML, CSS, PHP (where applicable)</dd>
+              </div>
+            </dl>
+            <h3>My role &amp; contributions</h3>
+            <p>
+              I collaborated with the dealership to understand its brand,
+              business goals, and website requirements. I then developed the
+              visual direction and implemented the design within our existing
+              WordPress platform so the dealer could further edit and control
+              their site.
+            </p>
+            <ul class="contributions-list">
+              <li>Client consultation and requirements gathering</li>
+              <li>Website layout, visual design, and Figma mockup</li>
+              <li>Theme development using HTML, CSS, and JavaScript</li>
+              <li>Responsive design, SEO, and accessibility considerations</li>
+              <li>WordPress page customization and front-end implementation</li>
+              <li>Manufacturer branding and co-op marketing compliance</li>
+            </ul>
+            <h3>Technical scope</h3>
+            <p>
+              Backend infrastructure and inventory management were maintained by
+              a separate development team on Sandhills Global's standardized
+              platform. My work focused on the website's design, presentation,
+              and front-end experience.
+            </p>
+          </template>
+        </figure>
+
+        <figure class="work" data-name="Feed Stuff Bagging">
+          <div class="work-thumb">
+            <img
+              src="siteart/feestuffbagging.jpg"
+              alt="Feed Stuff Bagging mockup"
+              loading="lazy"
+            />
+          </div>
+          <span class="scroll-hint">Click for full page ↗</span>
+          <template class="project-details">
+            <h2 class="project-title">Feed Stuff Bagging</h2>
+            <h3>Bringing the design to life</h3>
+            <p>
+              I translated the approved designs into a functional, responsive
+              website, handling the front-end implementation and visual
+              presentation. My work focused on custom layouts, page styling,
+              navigation, and responsive behavior.
+            </p>
+            <p>
+              The standardized backend, inventory functionality, and platform
+              infrastructure were handled by a separate team. My
+              responsibilities centered on the design and front-end website
+              experience.
+            </p>
+            <h3 class="project-specs-title">Project specifications</h3>
+            <dl class="project-specs">
+              <div>
+                <dt>Client</dt>
+                <dd>Feed Stuff Bagging</dd>
+              </div>
+              <div>
+                <dt>Industry</dt>
+                <dd>Animal feed &amp; agricultural services</dd>
+              </div>
+              <div>
+                <dt>My role</dt>
+                <dd>Website Designer &amp; Front-End Developer</dd>
+              </div>
+              <div>
+                <dt>Responsibilities</dt>
+                <dd>Consultation, UI design, front-end development</dd>
+              </div>
+              <div>
+                <dt>Platform</dt>
+                <dd>Custom HTML</dd>
+              </div>
+              <div>
+                <dt>Technologies</dt>
+                <dd>HTML, CSS, JavaScript</dd>
+              </div>
+            </dl>
+            <h3>My role &amp; contributions</h3>
+            <p>
+              I managed the website's design and front-end implementation,
+              working directly with the client to turn their business needs into
+              a functional digital experience.
+            </p>
+            <ul class="contributions-list">
+              <li>Client consultation and requirements gathering</li>
+              <li>Website layout, visual design, and Figma mockup</li>
+              <li>Front-end development using HTML, CSS, and JavaScript</li>
+              <li>Responsive design, SEO, and accessibility considerations</li>
+            </ul>
+            <h3>Technical scope</h3>
+            <p>
+              Backend infrastructure and inventory management were maintained by
+              a separate development team on Sandhills Global's standardized
+              platform. My work focused on the website's design, presentation,
+              and front-end experience.
+            </p>
+          </template>
+        </figure>
+        <figure class="work" data-name="Haug Implement Co.">
+          <div class="work-thumb">
+            <img
+              src="siteart/haugimplement.jpg"
+              alt="Haug Implement Co. mockup"
+              loading="lazy"
+            />
+          </div>
+          <span class="scroll-hint">Click for full page ↗</span>
+          <template class="project-details">
+            <h2 class="project-title">Haug Implement Co.</h2>
+            <h3>Bringing the design to life</h3>
+            <p>
+              I translated the approved designs into a functional, responsive
+              website, handling the front-end implementation and visual
+              presentation. My work focused on custom layouts, page styling,
+              navigation, and responsive behavior.
+            </p>
+            <p>
+              The standardized backend, inventory functionality, and platform
+              infrastructure were handled by a separate team. My
+              responsibilities centered on the design and front-end website
+              experience.
+            </p>
+            <h3 class="project-specs-title">Project specifications</h3>
+            <dl class="project-specs">
+              <div>
+                <dt>Client</dt>
+                <dd>Haug Implement Co.</dd>
+              </div>
+              <div>
+                <dt>Industry</dt>
+                <dd>Agricultural equipment</dd>
+              </div>
+              <div>
+                <dt>My role</dt>
+                <dd>Website Designer &amp; Front-End Developer</dd>
+              </div>
+              <div>
+                <dt>Responsibilities</dt>
+                <dd>Consultation, UI design, front-end development</dd>
+              </div>
+              <div>
+                <dt>Platform</dt>
+                <dd>WordPress / Sandhills Global CMS</dd>
+              </div>
+              <div>
+                <dt>Technologies</dt>
+                <dd>HTML, CSS, PHP (Where applicable)</dd>
+              </div>
+            </dl>
+            <h3>My role &amp; contributions</h3>
+            <p>
+              I worked with the client to understand its brand, goals, and
+              requirements, then shaped those needs into the visual design and
+              responsive front-end implementation.
+            </p>
+            <ul class="contributions-list">
+              <li>Client consultation and requirements gathering</li>
+              <li>
+                Website layout, visual design, and Figma/Photoshop mockups
+              </li>
+              <li>Front-end development using HTML, CSS, and JavaScript</li>
+              <li>Responsive design, SEO, and accessibility considerations</li>
+            </ul>
+            <h3>Technical scope</h3>
+            <p>
+              Backend infrastructure and inventory management were maintained by
+              a separate development team on Sandhills Global's standardized
+              platform. My work focused on the website's design, presentation,
+              and front-end experience.
+            </p>
+          </template>
+        </figure>
+
+        <figure class="work" data-name="Rapid Equipment">
+          <div class="work-thumb">
+            <img
+              src="siteart/rapid-new.jpg"
+              alt="Rapid Equipment mockup"
+              loading="lazy"
+            />
+          </div>
+          <span class="scroll-hint">Click for full page ↗</span>
+          <template class="project-details">
+            <h2 class="project-title">Rapid Equipment</h2>
+            <h3>Bringing the design to life</h3>
+            <p>
+              I translated the approved designs into a functional, responsive
+              website, handling the front-end implementation and visual
+              presentation. My work focused on custom layouts, page styling,
+              navigation, and responsive behavior.
+            </p>
+            <p>
+              The standardized backend, inventory functionality, and platform
+              infrastructure were handled by a separate team. My
+              responsibilities centered on the design and front-end website
+              experience.
+            </p>
+            <h3 class="project-specs-title">Project specifications</h3>
+            <dl class="project-specs">
+              <div>
+                <dt>Client</dt>
+                <dd>Rapid Equipment</dd>
+              </div>
+              <div>
+                <dt>Industry</dt>
+                <dd>Construction Equipment</dd>
+              </div>
+              <div>
+                <dt>My role</dt>
+                <dd>Website Designer &amp; Front-End Developer</dd>
+              </div>
+              <div>
+                <dt>Responsibilities</dt>
+                <dd>Consultation, UI design, front-end development</dd>
+              </div>
+              <div>
+                <dt>Platform</dt>
+                <dd>Custom HTML</dd>
+              </div>
+              <div>
+                <dt>Technologies</dt>
+                <dd>HTML, CSS, JavaScript</dd>
+              </div>
+            </dl>
+            <h3>My role &amp; contributions</h3>
+            <p>
+              I worked with the client to understand its brand, goals, and
+              requirements, then shaped those needs into the visual design and
+              responsive front-end implementation.
+            </p>
+            <ul class="contributions-list">
+              <li>Client consultation and requirements gathering</li>
+              <li>Website layout, visual design, and Figma mockup</li>
+              <li>Front-end development using HTML, CSS, and JavaScript</li>
+              <li>Responsive design, SEO, and accessibility considerations</li>
+            </ul>
+            <h3>Technical scope</h3>
+            <p>
+              Backend infrastructure and inventory management were maintained by
+              a separate development team on Sandhills Global's standardized
+              platform. My work focused on the website's design, presentation,
+              and front-end experience.
+            </p>
+          </template>
+        </figure>
+
+        <figure class="work" data-name="LifeMap">
+          <div class="work-thumb">
+            <img
+              src="siteart/Lifemap.png"
+              alt="LifeMap Mockup"
+              loading="lazy"
+            />
+          </div>
+          <span class="scroll-hint">Click for full page ↗</span>
+          <template class="project-details">
+            <h2 class="project-title">LifeMap</h2>
+            <a
+              class="btn btn-primary"
+              target="blank"
+              href="https://ekenni.github.io/LifeMap/"
+              >View Project</a
+            >
+            <h3>Personal React Project</h3>
+            <p>
+              LifeMap is a city comparison application designed to help users
+              explore and compare locations across the United States. The goal
+              was to bring together information about housing, cost of living,
+              demographics, economic conditions, and safety into one interactive
+              experience.
+            </p>
+            <p>
+              Unlike my professional website projects, LifeMap was an
+              opportunity to step outside my usual HTML and CSS workflow and
+              focus on learning React, working with external APIs, and
+              understanding how larger front-end applications are structured.
+            </p>
+            <h3 class="project-specs-title">Project specifications</h3>
+            <dl class="project-specs">
+              <div>
+                <dt>Project</dt>
+                <dd>LifeMap – City Comparison Application</dd>
+              </div>
+              <div>
+                <dt>My role</dt>
+                <dd>Front-End Developer</dd>
+              </div>
+              <div>
+                <dt>Responsibilities</dt>
+                <dd>React development, API integration, UI implementation</dd>
+              </div>
+              <div>
+                <dt>Platform</dt>
+                <dd>React</dd>
+              </div>
+              <div>
+                <dt>Technologies</dt>
+                <dd>React, JavaScript, CSS, HTML, Git</dd>
+              </div>
+            </dl>
+            <h3>The development process</h3>
+            <p>
+              I started with an existing project foundation rather than building
+              the entire application from scratch. From there, I adapted and
+              expanded the project to support my own idea, functionality, and
+              features
+            </p>
+            <p>
+              My main focus was learning how to organize a React application
+              into reusable components and understand how individual pieces of
+              an application communicate with one another.
+            </p>
+            <p>
+              I developed a component-based structure that separated the
+              application's functionality into manageable sections:
+            </p>
+            <ul class="contributions-list">
+              <li>
+                <b>Search:</b> Handles city selection and search functionality.
+              </li>
+              <li><b>Cities:</b> Manages the selected city data.</li>
+              <li>
+                <b>CityCompare:</b> Brings the selected locations together for
+                comparison.
+              </li>
+              <li>
+                <b>HighlightedMetrics:</b> Displays important statistics and
+                comparison highlights.
+              </li>
+            </ul>
+            <h3>Working with APIs</h3>
+            <p>
+              One of the biggest learning curves was integrating external APIs
+              and understanding how to work with data that comes from different
+              sources.
+            </p>
+            <p>
+              I worked with the U.S. Census API to retrieve demographic and
+              geographic information and explored the FBI Crime Data Explorer
+              API to incorporate crime statistics.
+            </p>
+            <p>
+              API integration was one of the most challenging parts of the
+              project. I spent time researching documentation, using Google to
+              find examples, and working with AI tools to understand unfamiliar
+              code, troubleshoot errors, and explore different approaches.
+            </p>
+            <p>
+              There is still plenty I want to improve, particularly my ability
+              to independently write and troubleshoot more complex API
+              integrations. That's part of what makes this project valuable to
+              me: it gave me a practical environment to identify gaps in my
+              knowledge and actively work on them.
+            </p>
+          </template>
+        </figure>
+      </div>
+    </div>
+
+    <section class="experience" id="experience">
+      <header class="experience-heading">
+        <h2 class="section-title">A Little History.<br />A Lot of Websites.</h2>
+      </header>
+
+      <div class="experience-layout">
+        <div class="experience-intro">
+          <p>
+            I started my career at Sandhills Global as an intern while
+            completing my degrees at Iowa Western. Before graduating, I was
+            offered a full-time position as an Interactive Designer. Since then,
+            I've grown into a Senior Interactive Designer, working with clients
+            to turn their ideas into custom, functional websites.
+          </p>
+          <div class="experience-highlights">
+            <div class="experience-highlight">
+              <strong>200+</strong>
+              <span>websites built</span>
+            </div>
+            <div class="experience-highlight">
+              <strong>7</strong>
+              <span>designers trained</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="experience-timeline">
+          <article class="experience-entry">
+            <span class="experience-marker" aria-hidden="true"></span>
+            <div class="experience-card">
+              <p class="experience-date">
+                <time datetime="2022-05">May 2022</time> – Present
+              </p>
+              <h3>Senior Interactive Designer</h3>
+              <p class="experience-company">Sandhills Global</p>
+              <ul class="experience-duties">
+                <li>
+                  Designed and developed 200+ websites for businesses across a
+                  variety of industries.
+                </li>
+                <li>
+                  Worked directly with clients to understand their goals,
+                  develop concepts, and create custom website experiences.
+                </li>
+                <li>
+                  Created website mockups and visual concepts for major brands,
+                  including Dynapac, Daimler, and Volvo.
+                </li>
+                <li>
+                  Built responsive front-end experiences using HTML, CSS,
+                  JavaScript, WordPress, and the company's proprietary CMS.
+                </li>
+                <li>
+                  Conducted accessibility audits and applied SEO and usability
+                  best practices.
+                </li>
+                <li>
+                  Rebuilt new-hire training documentation and personally trained
+                  seven designers.
+                </li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="experience-entry">
+            <span class="experience-marker" aria-hidden="true"></span>
+            <div class="experience-card education-card">
+              <p class="experience-date">Education</p>
+              <h3>Iowa Western Community College</h3>
+              <ul class="experience-duties">
+                <li>
+                  Associate of Applied Science — Web Design and Development
+                </li>
+                <li>
+                  Associate of Applied Science — Web Applications and Computer
+                  Programming
+                </li>
+              </ul>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <div class="about" id="about">
+      <h2 class="section-title">Behind the Screen</h2>
+      <p class="about-tagline">The person behind the pixels.</p>
+      <p>
+        When I'm not designing websites or experimenting with code, there's a
+        good chance I'm watching something terrifying, getting invested in an
+        anime, or spending time in the gym.
+      </p>
+      <p>
+        I'm a horror enthusiast with a soft spot for all things creepy,
+        unsettling, and a little strange. I'm equally happy getting lost in a
+        good anime or chasing another personal record in the weight room.
+        Outside of that, I'm engaged, planning a move to Ohio, and usually
+        accompanied by my Rottweiler and black cat.
+      </p>
+      <p>
+        I'm naturally curious and always looking for something new to learn,
+        whether that's a new technology, a different way to approach a design,
+        or a project that pushes me outside my comfort zone.
+      </p>
+    </div>
+
+    <footer class="site-footer">
+      <div class="footer-inner">
+        <div class="footer-main">
+          <div class="footer-message">
+            <h2>Let’s talk.</h2>
+            <p class="footer-description">
+              Have an idea, a question, or just want to say hello? I’d love to
+              hear from you.
+            </p>
+          </div>
+          <div class="footer-contacts">
+            <a class="footer-contact" href="mailto:emmalovek@gmail.com">
+              <span class="footer-contact-icon" aria-hidden="true">
+                <i class="fa-regular fa-envelope"></i>
+              </span>
+              <span class="footer-contact-copy">
+                <span>Email</span>
+                <strong>emmalovek@gmail.com</strong>
+              </span>
+              <span class="footer-contact-arrow" aria-hidden="true">↗</span>
+            </a>
+            <a
+              class="footer-contact"
+              href="https://www.linkedin.com/in/emma-kennington-11a0491b5/"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              <span class="footer-contact-icon" aria-hidden="true">
+                <i class="fa-brands fa-linkedin-in"></i>
+              </span>
+              <span class="footer-contact-copy">
+                <span>LinkedIn</span>
+                <strong>Connect with me</strong>
+              </span>
+              <span class="footer-contact-arrow" aria-hidden="true">↗</span>
+            </a>
+          </div>
+        </div>
+
+        <div class="footer-bottom">
+          <a class="footer-logo" href="#top" aria-label="Back to top">
+            <img src="logo.png" alt="" />
+          </a>
+          <nav class="footer-nav" aria-label="Footer navigation">
+            <ul>
+              <li><a href="#work">Work</a></li>
+              <li><a href="#experience">Experience</a></li>
+              <li><a href="#skills">Skills</a></li>
+              <li><a href="#about">About</a></li>
+              <li>
+                <a href="siteart/resume2026.pdf" target="_blank" rel="noopener"
+                  >Resume</a
+                >
+              </li>
+            </ul>
+          </nav>
+        </div>
+      </div>
+    </footer>
+
+    <div
+      class="lightbox"
+      id="lightbox"
+      role="dialog"
+      aria-modal="true"
+      aria-label="Project details"
+    >
+      <button class="lightbox-close" id="lightboxClose" aria-label="Close">
+        &times;
+      </button>
+      <div class="lightbox-scroll">
+        <figure>
+          <img id="lightboxImg" src="" alt="" />
+        </figure>
+      </div>
+      <article class="lightbox-details" id="lightboxDetails"></article>
+    </div>
+
+    <dialog
+      class="horror-reveal"
+      id="horrorReveal"
+      aria-label="A dark corridor waits at the end"
+    >
+      <img
+        class="horror-reveal-image"
+        src="siteart/scary-girl.jpg"
+        alt="Creepy Girl"
+      />
+      <button
+        class="horror-reveal-close"
+        id="horrorRevealClose"
+        type="button"
+        aria-label="Close the horror reveal"
+      >
+        &times;
+      </button>
+    </dialog>
+
+    <script>
+      const $ = (selector, root = document) => root.querySelector(selector);
+      const $$ = (selector) => [...document.querySelectorAll(selector)];
+      const pageLoader = $("#pageLoader");
+      const navToggle = $("#navToggle");
+      const siteNav = $("#siteNav");
+      const lightbox = $("#lightbox");
+      const lightboxImg = $("#lightboxImg");
+      const lightboxDetails = $("#lightboxDetails");
+      const horrorWarning = $("#horrorWarning");
+      const horrorReveal = $("#horrorReveal");
+      const audio = $("#myAudio");
+
+      setTimeout(() => pageLoader.classList.add("is-hidden"), 1500);
+
+      navToggle.addEventListener("click", () => {
+        const open = siteNav.classList.toggle("open");
+        navToggle.classList.toggle("open", open);
+        navToggle.setAttribute("aria-expanded", open);
+      });
+      siteNav.addEventListener("click", (event) => {
+        if (!event.target.closest("a")) return;
+        siteNav.classList.remove("open");
+        navToggle.classList.remove("open");
+        navToggle.setAttribute("aria-expanded", "false");
+      });
+
+      const reduceMotion =
+        window.matchMedia &&
+        window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+      if (!reduceMotion && "IntersectionObserver" in window) {
+        const observer = new IntersectionObserver(
+          (entries) => {
+            entries.forEach((entry) => {
+              if (!entry.isIntersecting) return;
+              entry.target.classList.add("is-visible");
+              observer.unobserve(entry.target);
+            });
+          },
+          { threshold: 0.15 },
+        );
+
+        $$(
+          ".about, .projects-sub, .work, .experience-intro, .experience-entry",
+        ).forEach((element) => {
+          element.classList.add("scroll-reveal");
+          observer.observe(element);
+        });
+      }
+
+      function closeLightbox() {
+        lightbox.classList.remove("open");
+        document.body.classList.remove("lightbox-open");
+        lightboxImg.src = "";
+      }
+
+      $$(".work").forEach((card) => {
+        card.addEventListener("click", () => {
+          const image = $("img", card);
+          const template = $(".project-details", card);
+          if (!template) {
+            throw new Error(`Missing project details: ${card.dataset.name}`);
+          }
+          lightboxDetails.replaceChildren(template.content.cloneNode(true));
+          lightboxImg.src = image.src;
+          lightboxImg.alt = image.alt;
+          lightbox.classList.add("open");
+          document.body.classList.add("lightbox-open");
+        });
+      });
+      $("#lightboxClose").addEventListener("click", closeLightbox);
+      lightbox.addEventListener("click", (event) => {
+        if (event.target === lightbox) closeLightbox();
+      });
+      document.addEventListener("keydown", (event) => {
+        if (event.key === "Escape") closeLightbox();
+      });
+
+      function getCookie(name) {
+        const cookie = document.cookie
+          .split(";")
+          .find((item) => item.trim().startsWith(name + "="));
+        return cookie ? cookie.trim().slice(name.length + 1) : "";
+      }
+
+      function setCookie(name, value) {
+        document.cookie = `${name}=${value}; path=/; SameSite=Lax${
+          location.protocol === "https:" ? "; Secure" : ""
+        }`;
+      }
+
+      const horrorChoice = getCookie("horrorPreference");
+      let horrorRevealEnabled = horrorChoice === "yes";
+      let horrorRevealShown = getCookie("horrorRevealShown") === "yes";
+      if (horrorChoice === "yes" || horrorChoice === "no") {
+        horrorWarning.hidden = true;
+      }
+
+      function showHorrorRevealAtBottom() {
+        if (
+          !horrorRevealEnabled ||
+          horrorRevealShown ||
+          window.scrollY + window.innerHeight <
+            document.documentElement.scrollHeight - 2
+        ) {
+          return;
+        }
+        horrorRevealShown = true;
+        setCookie("horrorRevealShown", "yes");
+        document.body.classList.add("horror-reveal-open");
+        horrorReveal.showModal();
+      }
+
+      window.addEventListener("scroll", showHorrorRevealAtBottom, {
+        passive: true,
+      });
+      window.addEventListener("resize", showHorrorRevealAtBottom);
+      horrorWarning.addEventListener("click", (event) => {
+        const choice = event.target.closest("[data-horror-choice]")?.dataset
+          .horrorChoice;
+        if (!choice) return;
+        horrorRevealEnabled = choice === "yes";
+        setCookie("horrorPreference", choice);
+        horrorWarning.hidden = true;
+        showHorrorRevealAtBottom();
+      });
+      $("#horrorRevealClose").addEventListener("click", () =>
+        horrorReveal.close(),
+      );
+      horrorReveal.addEventListener("close", () =>
+        document.body.classList.remove("horror-reveal-open"),
+      );
+
+      const audioButton = $("#audioBtn");
+      audio.volume = 0.2;
+      audioButton.addEventListener("click", () =>
+        audio.paused ? audio.play() : audio.pause(),
+      );
+    </script>
+  </body>
+</html>
