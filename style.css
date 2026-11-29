@@ -219,6 +219,9 @@ nav ul li a.nav-resume:hover {
   border-radius: 10px;
   cursor: pointer;
 }
+.nav-close {
+  display: none;
+}
 .nav-toggle span {
   display: block;
   width: 20px;
@@ -770,7 +773,7 @@ hr.squiggle {
 }
 .work-wrapper {
   width: 95%;
-  max-width: 1500px;
+  max-width: 1800px;
   margin: 0 auto;
   display: grid;
   grid-template-columns: repeat(3, 1fr);
@@ -781,7 +784,6 @@ hr.squiggle {
   margin: 0;
   overflow: hidden;
   border: 1px solid var(--line);
-  border-radius: 14px;
   background: var(--bg-panel);
   cursor: pointer;
   transition:
@@ -802,7 +804,7 @@ hr.squiggle {
 }
 
 .work-thumb {
-  height: 320px;
+  height: 400px;
   overflow: hidden;
   position: relative;
 }
@@ -1288,6 +1290,29 @@ footer::before {
   nav.open {
     transform: translateX(0);
   }
+  nav .nav-close {
+    position: absolute;
+    top: 24px;
+    right: 22px;
+    display: grid;
+    width: 42px;
+    height: 42px;
+    place-items: center;
+    border: 1px solid var(--red-accessible);
+    border-radius: 50%;
+    background: transparent;
+    color: var(--text);
+    font-size: 30px;
+    line-height: 1;
+    cursor: pointer;
+    transition:
+      background-color 0.2s ease,
+      color 0.2s ease;
+  }
+  nav .nav-close:hover {
+    background: var(--red-accessible);
+    color: #fff;
+  }
   nav ul {
     flex-direction: column;
     align-items: flex-start;
@@ -1405,8 +1430,10 @@ footer::before {
     font-size: clamp(40px, 11vw, 58px);
   }
   .flip-card {
-    height: 300px;
+    height: 360px;
+    animation-range: entry 1% cover 10%;
   }
+
   .stat-num {
     font-size: 36px;
   }
